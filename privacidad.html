@@ -18,7 +18,7 @@
   ul { margin: 8px 0 16px 24px; }
   li { margin-bottom: 6px; color: #333; font-size: 0.97rem; }
   a  { color: #16a34a; }
-  .lang-switch { text-align: center; margin-bottom: 24px; }
+  .lang-switch { text-align: center; margin-bottom: 24px; display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
   .lang-switch a { display: inline-block; padding: 6px 18px; border: 1px solid #22c55e; border-radius: 20px; color: #16a34a; text-decoration: none; font-size: 0.85rem; }
   .lang-switch a:hover { background: #22c55e; color: white; }
   footer { text-align: center; margin-top: 60px; padding-top: 24px; border-top: 1px solid #e0e0e0; font-size: 0.82rem; color: #aaa; }
@@ -26,11 +26,16 @@
 </head>
 <body>
 <div class="container">
-  <div class="lang-switch"><a href="privacy.html">🇬🇧 English version</a></div>
+  <div class="lang-switch">
+    <a href="privacy.html">🇬🇧 English</a>
+    <a href="privacidade.html">🇵🇹 Português</a>
+    <a href="confidentialite.html">🇫🇷 Français</a>
+    <a href="datenschutz.html">🇩🇪 Deutsch</a>
+  </div>
   <header>
     <h1>IRONLINK</h1>
     <h2>Política de Privacidad</h2>
-    <p>Última actualización: 5 de junio de 2025</p>
+    <p>Última actualización: 30 de junio de 2026</p>
   </header>
 
   <h3>1. Responsable del tratamiento</h3>
@@ -48,38 +53,49 @@
     <li>Fecha de nacimiento</li>
     <li>País, región y ciudad de residencia</li>
     <li>Peso corporal</li>
-    <li>Registros de entrenamiento (ejercicios, series, repeticiones, pesos)</li>
+    <li>Registros de entrenamiento (ejercicios, series, repeticiones, pesos, notas)</li>
+    <li>Lista de amigos y solicitudes de amistad dentro de la aplicación</li>
+    <li>Retos creados, aceptados o completados con otros usuarios</li>
+    <li>Idioma y preferencias visuales seleccionadas en la aplicación</li>
   </ul>
   <h4>2.2 Datos generados automáticamente</h4>
   <ul>
     <li>Fecha y hora de los registros</li>
     <li>Identificador único de usuario (UID de Firebase Authentication)</li>
     <li>Marcas personales (PRs) calculadas a partir de los registros</li>
+    <li>Logros y medallas desbloqueadas a partir de tu actividad</li>
   </ul>
+  <h4>2.3 Datos relacionados con compras dentro de la aplicación</h4>
+  <p>Si adquieres la suscripción <strong>IRONLINK Pro</strong>, la compra se gestiona íntegramente a través de <strong>Google Play Billing</strong>. No recibimos ni almacenamos datos de tu tarjeta de pago. Únicamente recibimos de Google la confirmación de que tu cuenta tiene una suscripción activa, para poder habilitar las funciones Pro correspondientes. Consulta la política de privacidad de Google Play para más información sobre el tratamiento de tus datos de pago.</p>
 
   <h3>3. Finalidad del tratamiento</h3>
   <p>Los datos recopilados se utilizan exclusivamente para:</p>
   <ul>
     <li>Permitirte registrar y visualizar tus entrenamientos</li>
-    <li>Calcular y mostrar tus marcas personales</li>
+    <li>Calcular y mostrar tus marcas personales y logros</li>
     <li>Mostrarte en el ranking global y regional de la aplicación</li>
-    <li>Permitirte participar en retos con otros usuarios</li>
+    <li>Permitirte añadir amigos y participar en retos con otros usuarios</li>
     <li>Personalizar tu experiencia en la aplicación (paleta de colores, idioma)</li>
-    <li>Enviarte notificaciones relevantes sobre la aplicación</li>
+    <li>Enviarte notificaciones relevantes sobre la aplicación, incluidas notificaciones del cronómetro de descanso</li>
+    <li>Gestionar tu suscripción Pro y habilitar las funciones correspondientes</li>
+    <li>Prevenir el uso fraudulento, abusivo o automatizado (bots) de la aplicación</li>
   </ul>
 
   <h3>4. Base jurídica del tratamiento</h3>
   <ul>
     <li>Tu consentimiento explícito al crear una cuenta y aceptar estos términos</li>
-    <li>La ejecución del contrato de prestación del servicio de la aplicación</li>
+    <li>La ejecución del contrato de prestación del servicio de la aplicación, incluida la suscripción Pro</li>
     <li>El cumplimiento de obligaciones legales aplicables</li>
+    <li>Nuestro interés legítimo en proteger la aplicación frente a abusos, fraude y accesos no autorizados</li>
   </ul>
 
   <h3>5. Destinatarios de los datos</h3>
   <h4>5.1 Google Firebase (Google LLC)</h4>
-  <p>Utilizamos Firebase Authentication para el inicio de sesión, Firestore para el almacenamiento de datos y Firebase Hosting para alojar la aplicación. Puedes consultar la política de privacidad de Google en: <a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></p>
+  <p>Utilizamos Firebase Authentication para el inicio de sesión, Firestore para el almacenamiento de datos, Firebase Hosting para alojar la aplicación, y Firebase App Check para verificar que las solicitudes provienen de la aplicación legítima y prevenir el acceso automatizado o fraudulento. Puedes consultar la política de privacidad de Google en: <a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></p>
   <h4>5.2 Google Sign-In</h4>
   <p>El inicio de sesión se realiza a través de Google OAuth. Al iniciar sesión, Google comparte tu nombre, correo electrónico y foto de perfil con IRONLINK.</p>
+  <h4>5.3 Google Play Billing</h4>
+  <p>Si compras la suscripción Pro a través de Google Play, Google procesa el pago y la gestión de la suscripción conforme a sus propias condiciones y política de privacidad. IRONLINK solo recibe el estado de tu suscripción (activa/inactiva), no datos financieros.</p>
   <p>No compartimos tus datos con ningún otro tercero, ni los vendemos, cedemos o alquilamos a anunciantes o empresas externas.</p>
 
   <h3>6. Transferencias internacionales</h3>
@@ -87,7 +103,7 @@
 
   <h3>7. Plazo de conservación</h3>
   <p>Conservamos tus datos mientras mantengas una cuenta activa en IRONLINK. Si eliminas tu cuenta, todos tus datos personales son eliminados de forma permanente e irreversible en un plazo máximo de 30 días.</p>
-  <p>Los datos de ranking pueden permanecer en caché temporal durante un período breve tras la eliminación de la cuenta.</p>
+  <p>Los datos de ranking, retos compartidos con otros usuarios y caché pueden permanecer de forma temporal y breve tras la eliminación de la cuenta.</p>
 
   <h3>8. Derechos del usuario</h3>
   <p>De conformidad con el RGPD y la LOPDGDD, tienes los siguientes derechos:</p>
@@ -110,23 +126,28 @@
   <ul>
     <li>Autenticación mediante OAuth 2.0 de Google</li>
     <li>Almacenamiento cifrado en servidores de Google Firebase</li>
-    <li>Reglas de seguridad de Firestore que limitan el acceso a los datos</li>
+    <li>Reglas de seguridad de Firestore que limitan el acceso a los datos exclusivamente a su propietario</li>
+    <li>Firebase App Check con reCAPTCHA v3 para verificar que las solicitudes provienen de la aplicación legítima</li>
     <li>Comunicaciones cifradas mediante HTTPS/TLS</li>
   </ul>
 
-  <h3>11. Cookies y tecnologías similares</h3>
+  <h3>11. Cookies, almacenamiento local y notificaciones</h3>
   <p>IRONLINK puede utilizar el almacenamiento local del navegador (localStorage) para guardar preferencias de usuario como el tema de color o el idioma. Estos datos no se transmiten a nuestros servidores y permanecen exclusivamente en tu dispositivo.</p>
+  <p>Si activas las notificaciones, IRONLINK puede enviarte avisos del navegador (por ejemplo, cuando finaliza el cronómetro de descanso entre series) mediante un Service Worker instalado en tu dispositivo. Puedes desactivar las notificaciones en cualquier momento desde los ajustes de tu navegador o sistema operativo.</p>
   <p>No utilizamos cookies de seguimiento ni publicidad.</p>
 
-  <h3>12. Cambios en la política de privacidad</h3>
+  <h3>12. Suscripción IRONLINK Pro</h3>
+  <p>IRONLINK ofrece una suscripción opcional de pago ("IRONLINK Pro") gestionada a través de Google Play Billing, que desbloquea funciones adicionales dentro de la aplicación. La aplicación es gratuita y totalmente funcional sin necesidad de suscribirse. La gestión de pagos, renovaciones, cancelaciones y reembolsos se realiza a través de tu cuenta de Google Play, conforme a las políticas de Google.</p>
+
+  <h3>13. Cambios en la política de privacidad</h3>
   <p>Podemos actualizar esta Política de Privacidad ocasionalmente. Te notificaremos cualquier cambio significativo mediante un aviso dentro de la aplicación.</p>
 
-  <h3>13. Contacto</h3>
+  <h3>14. Contacto</h3>
   <p><strong>Dennis Travel Manjón</strong><br>
   Email: <a href="mailto:ironlinktm@gmail.com">ironlinktm@gmail.com</a><br>
   Aplicación: IRONLINK</p>
 
-  <footer>© 2025 IRONLINK · Dennis Travel Manjón · <a href="mailto:ironlinktm@gmail.com">ironlinktm@gmail.com</a></footer>
+  <footer>© 2026 IRONLINK · Dennis Travel Manjón · <a href="mailto:ironlinktm@gmail.com">ironlinktm@gmail.com</a></footer>
 </div>
 </body>
 </html>

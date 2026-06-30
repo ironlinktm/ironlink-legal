@@ -17,7 +17,7 @@
   ul { margin: 8px 0 16px 24px; }
   li { margin-bottom: 6px; color: #333; font-size: 0.97rem; }
   a  { color: #16a34a; }
-  .lang-switch { text-align: center; margin-bottom: 24px; }
+  .lang-switch { text-align: center; margin-bottom: 24px; display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
   .lang-switch a { display: inline-block; padding: 6px 18px; border: 1px solid #22c55e; border-radius: 20px; color: #16a34a; text-decoration: none; font-size: 0.85rem; }
   .lang-switch a:hover { background: #22c55e; color: white; }
   footer { text-align: center; margin-top: 60px; padding-top: 24px; border-top: 1px solid #e0e0e0; font-size: 0.82rem; color: #aaa; }
@@ -25,18 +25,23 @@
 </head>
 <body>
 <div class="container">
-  <div class="lang-switch"><a href="terminos.html">🇪🇸 Versión en español</a></div>
+  <div class="lang-switch">
+    <a href="terminos.html">🇪🇸 Español</a>
+    <a href="termos.html">🇵🇹 Português</a>
+    <a href="conditions.html">🇫🇷 Français</a>
+    <a href="bedingungen.html">🇩🇪 Deutsch</a>
+  </div>
   <header>
     <h1>IRONLINK</h1>
     <h2>Terms and Conditions of Use</h2>
-    <p>Last updated: June 5, 2025</p>
+    <p>Last updated: June 30, 2026</p>
   </header>
 
   <h3>1. Owner Identification</h3>
   <p>Owner: <strong>Dennis Travel Manjón</strong> · Email: <a href="mailto:ironlinktm@gmail.com">ironlinktm@gmail.com</a> · Country: Spain</p>
 
   <h3>2. Purpose and Acceptance</h3>
-  <p>These Terms govern access to and use of IRONLINK, a sports training diary that allows users to log exercises, track personal progress and compete in rankings with other users.</p>
+  <p>These Terms govern access to and use of IRONLINK, a sports training diary that allows users to log exercises, track personal progress, add friends, compete in rankings and participate in challenges with other users.</p>
   <p>Accessing and using IRONLINK constitutes full acceptance of these Terms. If you do not agree, you must stop using the application.</p>
 
   <h3>3. Access Requirements</h3>
@@ -63,52 +68,64 @@
   <h3>6. Acceptable Use</h3>
   <p>The following is expressly prohibited:</p>
   <ul>
-    <li>Entering false or inflated data to manipulate the ranking</li>
-    <li>Using scripts, bots or automated tools</li>
+    <li>Entering false or inflated data to manipulate the ranking, challenges or personal records</li>
+    <li>Using scripts, bots, reverse engineering or automated tools to interact with the application or its services</li>
+    <li>Circumventing, manipulating or attempting to disable the application's security mechanisms (including, but not limited to, usage rate limits and request verification systems)</li>
     <li>Attempting to access other users' data without authorisation</li>
     <li>Publishing offensive, discriminatory or illegal content</li>
     <li>Interfering with the technical operation of the application</li>
     <li>Making unauthorised commercial use of the application</li>
+    <li>Circumventing or manipulating the Pro subscription or in-app purchase system</li>
   </ul>
 
   <h3>7. User Content</h3>
-  <p>The user is solely responsible for the content they enter into IRONLINK. IRONLINK reserves the right to delete any content that violates these terms.</p>
+  <p>The user is solely responsible for the content they enter into IRONLINK, including training notes, challenge names and communications with other users. IRONLINK reserves the right to delete any content that violates these terms.</p>
 
   <h3>8. Rankings and Public Data</h3>
   <p>By registering, you agree that your username, profile photo, country, region, city, body weight, weight category, rank and personal records will be publicly visible in the leaderboard to other registered users.</p>
   <p>You can delete your account at any time from the Profile section to be removed from the ranking.</p>
 
-  <h3>9. Challenges</h3>
+  <h3>9. Friends and Challenges</h3>
   <ul>
-    <li>Challenges are voluntary and competitive in nature</li>
-    <li>Challenge progress data is visible to all participants</li>
-    <li>IRONLINK is not responsible for discrepancies between logged data and actual performance</li>
-    <li>Challenges have no monetary value or real prizes</li>
+    <li>You can send and receive friend requests with other registered users</li>
+    <li>Challenges are voluntary and competitive in nature, and can only be created between users who are already friends within the application</li>
+    <li>Progress data, scores and medals earned in challenges are visible to the participants of the corresponding challenge</li>
+    <li>IRONLINK is not responsible for discrepancies between logged data and actual performance, nor for the conduct of users within challenges or friend requests</li>
+    <li>Challenges have no monetary value or real prizes; medals earned are cosmetic in-app elements</li>
   </ul>
 
-  <h3>10. Service Limitations</h3>
-  <p>IRONLINK is provided "as is" and "as available". We do not guarantee uninterrupted availability, accuracy of calculations or indefinite data retention. We reserve the right to modify or discontinue the service with as much notice as possible.</p>
+  <h3>10. IRONLINK Pro Subscription</h3>
+  <ul>
+    <li>IRONLINK is free and fully functional without a subscription</li>
+    <li>The optional "IRONLINK Pro" subscription unlocks additional in-app features, and is purchased, renewed and cancelled through <strong>Google Play Billing</strong></li>
+    <li>Prices, billing periods, auto-renewal, cancellation and refunds are governed by Google Play's terms in effect at the time of purchase</li>
+    <li>IRONLINK does not process or store payment data; all financial management of the subscription is handled by Google</li>
+    <li>Access to Pro features may be revoked if the subscription expires, is cancelled or refunded</li>
+  </ul>
 
-  <h3>11. Health Disclaimer</h3>
+  <h3>11. Service Limitations</h3>
+  <p>IRONLINK is provided "as is" and "as available". We do not guarantee uninterrupted availability, accuracy of calculations or indefinite data retention. We reserve the right to modify or discontinue the service, including its free and Pro features, with as much notice as possible.</p>
+
+  <h3>12. Health Disclaimer</h3>
   <p>IRONLINK is a sports logging tool — <strong>it does not provide medical advice</strong>. The user assumes full responsibility for their physical activity and should consult a healthcare professional before starting any training programme.</p>
 
-  <h3>12. Intellectual Property</h3>
+  <h3>13. Intellectual Property</h3>
   <p>All rights over IRONLINK (name, logo, design, code) belong to Dennis Travel Manjón. Reproduction or commercial use without express authorisation is prohibited.</p>
 
-  <h3>13. Account Suspension and Deletion</h3>
-  <p>IRONLINK may suspend or delete accounts that violate these terms, enter false data, use offensive usernames or engage in abusive behaviour. The user may delete their own account from the Profile section.</p>
+  <h3>14. Account Suspension and Deletion</h3>
+  <p>IRONLINK may suspend or delete accounts that violate these terms, enter false data, use offensive usernames, attempt to circumvent the application's security mechanisms, or engage in abusive behaviour. The user may delete their own account from the Profile section.</p>
 
-  <h3>14. Amendments</h3>
+  <h3>15. Amendments</h3>
   <p>We may amend these Terms at any time. Significant changes will be notified within the application. Continued use implies acceptance of the new terms.</p>
 
-  <h3>15. Governing Law</h3>
+  <h3>16. Governing Law</h3>
   <p>These Terms are governed by Spanish law. For any dispute, the parties submit to the competent courts of the user's domicile in accordance with applicable consumer protection regulations.</p>
 
-  <h3>16. Contact</h3>
+  <h3>17. Contact</h3>
   <p><strong>Dennis Travel Manjón</strong><br>
   Email: <a href="mailto:ironlinktm@gmail.com">ironlinktm@gmail.com</a></p>
 
-  <footer>© 2025 IRONLINK · Dennis Travel Manjón · <a href="mailto:ironlinktm@gmail.com">ironlinktm@gmail.com</a></footer>
+  <footer>© 2026 IRONLINK · Dennis Travel Manjón · <a href="mailto:ironlinktm@gmail.com">ironlinktm@gmail.com</a></footer>
 </div>
 </body>
 </html>
